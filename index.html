@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1 id="title">freeCodeCamp Survey Form</h1>
+    <p id="description">
+      <em>Thank you for taking the time to help us improve the platform</em>
+    </p>
+    <form id="survey-form">
+      <fieldset>
+        <label for="name"
+          >Name:
+          <input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="What is your name?"
+            required
+        /></label>
+        <label for="email" id="email-label"
+          >Email:
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="What is your Email?"
+            required
+        /></label>
+        <label for="age" id="number-label"
+          >Age <span>(optional)</span>:
+          <input
+            id="number"
+            name="number"
+            type="number"
+            placeholder="What is your Age?"
+            min="8"
+            max="50"
+        /></label>
+        <label for="role" id="name-label"
+          >Which option best describes your current role?
+          <select id="dropdown" name="referrer">
+            <option value="">Select current role</option>
+            <option value="1">Student</option>
+            <option value="2">Full Time Job</option>
+            <option value="3">Full Time Learner</option>
+            <option value="4">Prefer not to say</option>
+            <option value="5">Other</option>
+          </select>
+        </label>
+        <label for="recommend"
+          >Would you recommend freeCodeCamp to a friend?
+          <br />
+          <label for="option"
+            ><input
+              id="option"
+              type="radio"
+              value="1"
+              name="option"
+              class="inline"
+            />
+            Yes</label
+          >
+          <br />
+          <label for="option"
+            ><input
+              id="option"
+              type="radio"
+              value="2"
+              name="option"
+              class="inline"
+            />
+            No</label
+          >
+        </label>
+        <br>
+        <label for="option"
+            ><input
+              id="option"
+              type="radio"
+              value="3"
+              name="option"
+              class="inline"
+            />
+            Maybe</label
+          >
+        </label>
+        <br>
+        <label for="feature" id="feature"
+          >What is your favorite feature of freeCodeCamp?
+          <select id="dropdown" name="referrer">
+            <option value="">Select your favorite feature</option>
+            <option value="1">Challenges</option>
+            <option value="2">Projects</option>
+            <option value="3">Community</option>
+            <option value="4">Open Source</option>
+          </select>
+        </label>
+        <label for="improve" id="improve">
+          What would you like to see improved? <span>(Check all that apply)</span>
+          <br>
+          <label for="c-option">
+            <input id="front-end" type="checkbox" value="1" name="front-end" /> Front-end Projects
+          </label>
+          <br>
+          <label for="c-option">
+            <input id="back-end" type="checkbox" value="2" name="back-end" /> Back-end Projects
+          </label>
+          <br>
+          <label for="c-option">
+            <input id="data" type="checkbox" value="3" name="data" /> Data Visualization
+          </label>   
+          <br>
+          <label for="c-option">
+            <input id="challenges" type="checkbox" value="4" name="challenges" /> Challenges
+          </label>       
+          <br>
+          <label for="c-option">
+            <input id="open" type="checkbox" value="5" name="open" /> Open Source Community
+          </label>
+          <br>
+          <label for="c-option">
+            <input id="gitter" type="checkbox" value="6" name="gitter" /> Gitter Help Rooms
+          </label>
+          <br>
+          <label for="c-option">
+            <input id="videos" type="checkbox" value="7" name="videos" /> Videos
+          </label>
+          <br>
+          <label for="c-option">
+            <input id="city" type="checkbox" value="8" name="city" /> City Meetups
+          </label>
+          <br>
+          <label for="c-option">
+            <input id="wiki" type="checkbox" value="9" name="wiki" /> Wiki
+          </label>
+          <br>
+          <label for="c-option">
+            <input id="form" type="checkbox" value="10" name="form" /> Form
+          </label>
+          <br>
+          <label for="c-option">
+            <input id="courses" type="checkbox" value="11" name="courses" /> Additional Courses
+          </label>
+        </label>
+          <br>
+        <label for="suggest" id="suggest">
+          Is there any comments or suggestions you would like to see?
+          <br>
+          <textarea for="suggest" id="suggest"></textarea>
+        </label>
+        <br>
+        <input type="submit" value="Submit" id="submit" />
+      </fieldset>
+    </form>
+  </body>
+</html>
